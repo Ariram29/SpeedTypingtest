@@ -1,0 +1,146 @@
+ .container {
+    background: linear-gradient(to left, #d4b7fd, #f3eaff);
+   
+    width: 100%;
+    height: 150vh;
+
+}
+
+.head {
+  
+    color: #4A47A3;
+
+    font-size: 40px;
+    font-weight: 650;
+    text-align: center;
+    margin-bottom:70px;
+    padding-top: 60px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.para {
+    color: #3e4c59;
+    font-size: 20px;
+    font-weight: 450;
+    margin-left: 100px;
+}
+
+.img {
+    width: 45px;
+    height: 45px;
+     margin-left: 100px;
+     margin-top:-20px;
+}
+
+.timer {
+    font-size: 35px;
+    color: #604575;
+    font-weight: 600;
+    margin-left:12px;
+}
+
+.seconds {
+    font-size: 17px;
+    font-weight: 500;
+    margin-left: 7px;
+    padding-top: 18px;
+    color:  #604575;
+     
+}
+
+.inner {
+    background-color: #f3eaff;
+    border-radius: 14px;
+    height: 47vh;
+    width: 70%;
+    border: solid 1px #9aa5b1;
+    padding-left: 15px;
+    padding-top: 10px;
+    margin-top: 20px;
+
+margin-left: 100px;
+    }
+
+
+.answer-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #3e4c59 #323f4b;
+    margin-bottom:15px;
+    margin-left: 20px; 
+    font-style: italic;
+}
+
+.textarea {
+    height: 20vh;
+    width: 85%;
+    border: solid 1px #9aa5b1;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 8px;
+}
+.textarea:focus {
+    outline: none;
+   box-shadow: 0 0 10px rgba(14, 13, 9, 0.3);
+   border:solid 2px rgb(183, 153, 184);
+}   
+
+.ans {
+    color: #3e4c59;
+    font-weight: 500;
+     margin-left: 100px;
+}
+
+.submit-btn {
+    background-color: #690cb0;
+    color: white; 
+    border: none;
+    font-weight: 650;
+    padding: 5px;
+    border-radius: 6px;
+    width:85px;
+    margin-top: 10px;
+    margin-left: 120px;
+    margin-right: 10px;
+
+}
+.submit-btn:hover{
+    background: #252061;
+    transform:scale(1.05);
+}
+
+.spinner{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+
+}
+.reset-btn {
+    background-color: white;
+    color: black; 
+    border: none;
+    font-weight: 650;
+    padding: 5px;
+    border-radius: 6px;
+    width:85px;
+
+}
+:placeholder-shown{
+    animation: fadeIn 2s ease-in;
+}
+::placeholder{
+    padding-left: 10px;
+    padding-top: 10px;
+    font:16px;
+    font-style: italic;
+}
+.reset-btn:hover{
+    background-color: rgb(0, 0, 0);
+    color: rgb(248, 245, 245); 
+    transform:scale(1.05);
+}
+@keyframes fadeIn{
+    from{opacity: 0; transform: translateY(20px);}
+    to{opacity:1; transform: translateY(0);}
+}
